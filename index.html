@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RunTrack — Defensa de Proyecto de Emprendimiento</title>
+
+<!-- Frameworks y librerías -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<!-- ════════ 01 · PORTADA ════════ -->
+<section class="slide active bg-portada" id="s1">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+  <div class="slide-content centrado">
+    <div class="pill glass reveal" data-d="0">
+      <i class="fa-solid fa-graduation-cap"></i> Instituto Tecnológico "PACCIOLI" · Punata
+    </div>
+    <div class="logo-mark reveal" data-d="1">
+      <i class="fa-solid fa-person-running"></i>
+    </div>
+    <h1 class="hero-title reveal" data-d="2">Run<span>Track</span></h1>
+    <p class="hero-sub reveal" data-d="3">Aplicación móvil de running para el control del rendimiento físico<br>de los corredores de Punata y el Valle Alto de Cochabamba</p>
+    <div class="autor-card glass reveal" data-d="4">
+      <div class="autor-item"><i class="fa-solid fa-user"></i><div><small>Postulante</small><b>Roy Paules Rosa</b></div></div>
+      <div class="autor-sep"></div>
+      <div class="autor-item"><i class="fa-solid fa-laptop-code"></i><div><small>Carrera</small><b>Sistemas Informáticos</b></div></div>
+      <div class="autor-sep"></div>
+      <div class="autor-item"><i class="fa-solid fa-chalkboard-user"></i><div><small>Tutor</small><b>Lic. Edwin Chavez M.</b></div></div>
+      <div class="autor-sep"></div>
+      <div class="autor-item"><i class="fa-regular fa-calendar"></i><div><small>Gestión</small><b>2026</b></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ 02 · EL PROBLEMA ════════ -->
+<section class="slide bg-problema" id="s2">
+  <div class="slide-content">
+    <div class="kicker reveal" data-d="0"><span class="kicker-num">02</span><span class="kicker-line"></span>DIAGNÓSTICO</div>
+    <h2 class="reveal" data-d="1">El problema que <em class="hl-rojo">resolvemos</em></h2>
+    <div class="problema-hero reveal" data-d="2">
+      <div class="problema-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+      <p>Los corredores de Punata y el Valle Alto <b>carecen de una herramienta digital local y accesible</b> para el control de su rendimiento físico</p>
+    </div>
+    <div class="grid-2">
+      <div class="card borde-naranja reveal" data-d="3">
+        <div class="card-head"><span class="icon-chip naranja"><i class="fa-solid fa-magnifying-glass-chart"></i></span><h3>Causas</h3></div>
+        <ul class="lista">
+          <li><i class="fa-solid fa-circle-xmark"></i>Apps internacionales <b>sin rutas verificadas</b> de la región</li>
+          <li><i class="fa-solid fa-circle-xmark"></i>Suscripciones extranjeras <b>costosas</b> (Bs. 60+/mes)</li>
+          <li><i class="fa-solid fa-circle-xmark"></i>Desconocimiento de la tecnología de monitoreo deportivo</li>
+        </ul>
+      </div>
+      <div class="card borde-rojo reveal" data-d="4">
+        <div class="card-head"><span class="icon-chip rojo"><i class="fa-solid fa-arrow-trend-down"></i></span><h3>Efectos</h3></div>
+        <ul class="lista">
+          <li><i class="fa-solid fa-circle-exclamation"></i><b>Bajo rendimiento</b> por falta de seguimiento</li>
+          <li><i class="fa-solid fa-circle-exclamation"></i><b>Desmotivación</b> y abandono de la práctica</li>
+          <li><i class="fa-solid fa-circle-exclamation"></i>Comunidad runner <b>fragmentada</b></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ 03 · LA SOLUCIÓN ════════ -->
+<section class="slide bg-solucion" id="s3">
+  <div class="slide-content">
+    <div class="kicker reveal" data-d="0"><span class="kicker-num">03</span><span class="kicker-line"></span>PROPUESTA DE VALOR</div>
+    <h2 class="reveal" data-d="1">La solución: <em class="hl-verde">RunTrack</em></h2>
+    <div class="banner-freemium reveal" data-d="2">
+      <i class="fa-solid fa-mobile-screen-button"></i>
+      <p>App para <b>Android e iOS</b> con modelo <b>freemium</b> · versión gratuita funcional + plan de pago de <span class="precio">Bs. 20<small>/mes</small></span></p>
+    </div>
+    <div class="grid-4">
+      <div class="card valor reveal" data-d="3">
+        <div class="valor-icon grad-verde"><i class="fa-solid fa-map-location-dot"></i></div>
+        <h3>Localización</h3>
+        <p>Única app con rutas verificadas de Punata y el Valle Alto</p>
+      </div>
+      <div class="card valor reveal" data-d="4">
+        <div class="valor-icon grad-amarillo"><i class="fa-solid fa-tag"></i></div>
+        <h3>Precio</h3>
+        <p>Bs. 20/mes frente a Bs. 60+ de la competencia internacional</p>
+      </div>
+      <div class="card valor reveal" data-d="5">
+        <div class="valor-icon grad-azul"><i class="fa-solid fa-users"></i></div>
+        <h3>Comunidad</h3>
+        <p>Espacio digital para los corredores de la región</p>
+      </div>
+      <div class="card valor reveal" data-d="6">
+        <div class="valor-icon grad-morado"><i class="fa-solid fa-flag-checkered"></i></div>
+        <h3>Cultura</h3>
+        <p>Difusión de los eventos deportivos locales</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ 04 · EL EMPRENDEDOR ════════ -->
+<section class="slide bg-emprendedor" id="s4">
+  <div class="blob blob-4"></div>
+  <div class="slide-content">
+    <div class="kicker claro reveal" data-d="0"><span class="kicker-num">04</span><span class="kicker-line"></span>AUTOEVALUACIÓN</div>
+    <h2 class="claro reveal" data-d="1">Perfil del <em class="hl-amarillo">emprendedor</em></h2>
+    <div class="grid-2">
+      <div class="card glass-dark perfil reveal" data-d="2">
+        <div class="perfil-avatar"><i class="fa-solid fa-user-astronaut"></i></div>
+        <h3>Roy Paules Rosa</h3>
+        <p class="perfil-rol">Técnico Superior en Sistemas Informáticos<br>Instituto Tecnológico "PACCIOLI"</p>
+        <div class="chips">
+          <span class="chip"><i class="fa-brands fa-react"></i> React Native</span>
+          <span class="chip"><i class="fa-solid fa-fire"></i> Firebase</span>
+          <span class="chip"><i class="fa-brands fa-js"></i> JavaScript</span>
+          <span class="chip"><i class="fa-brands fa-python"></i> Python</span>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card glass-dark mini reveal" data-d="3">
+          <span class="icon-chip verde"><i class="fa-solid fa-code"></i></span>
+          <div><h4>Desarrollador</h4><p>Capacidad técnica para construir y mantener la aplicación</p></div>
+        </div>
+        <div class="card glass-dark mini reveal" data-d="4">
+          <span class="icon-chip amarillo"><i class="fa-solid fa-person-running"></i></span>
+          <div><h4>Corredor amateur</h4><p>3 años de práctica: conoce el problema de primera mano</p></div>
+        </div>
+        <div class="card glass-dark mini reveal" data-d="5">
+          <span class="icon-chip azul"><i class="fa-solid fa-bullseye"></i></span>
+          <div><h4>Plan de mitigación</h4><p>Capacitación + contador externo + alianzas locales</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ 05 · OBJETIVOS ════════ -->
+<section class="slide bg-objetivos" id="s5">
+  <div class="slide-content">
+    <div class="kicker reveal" data-d="0"><span class="kicker-num">05</span><span class="kicker-line"></span>RUMBO DEL PROYECTO</div>
+    <h2 class="reveal" data-d="1">Objetivos</h2>
+    <div class="card obj-general reveal" data-d="2">
+      <span class="icon-chip amarillo grande"><i class="fa-solid fa-bullseye"></i></span>
+      <div>
+        <h3>Objetivo General</h3>
+        <p>Desarrollar e implementar la aplicación móvil RunTrack para el control del rendimiento físico de los corredores de Punata y el Valle Alto, mediante métricas deportivas, rutas verificadas y comunidad digital.</p>
+      </div>
+    </div>
+    <div class="grid-3">
+      <div class="card obj reveal" data-d="3">
+        <span class="tag tag-azul"><i class="fa-solid fa-gears"></i> Técnica</span>
+        <p>Programar el <b>MVP</b> con React Native y Firebase en un plazo de <b>8 meses</b></p>
+      </div>
+      <div class="card obj reveal" data-d="4">
+        <span class="tag tag-verde"><i class="fa-solid fa-chart-line"></i> Comercial</span>
+        <p>Captar <b>500 usuarios</b> y <b>75 suscriptores</b> de pago en 6 meses</p>
+      </div>
+      <div class="card obj reveal" data-d="5">
+        <span class="tag tag-naranja"><i class="fa-solid fa-coins"></i> Financiera</span>
+        <p>Cubrir los costos operativos en el <b>primer año</b>, dentro del RTS</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ 06 · MERCADO Y COMPETENCIA ════════ -->
+<section class="slide bg-mercado" id="s6">
+  <div class="slide-content">
+    <div class="kicker reveal" data-d="0"><span class="kicker-num">06</span><span class="kicker-line"></span>PLAN DE MERCADO</div>
+    <h2 class="reveal" data-d="1">Mercado y <em class="hl-azul">competencia</em></h2>
+    <div class="grid-2">
+      <div class="card reveal" data-d="2">
+        <div class="card-head"><span class="icon-chip azul"><i class="fa-solid fa-users-viewfinder"></i></span><h3>Público objetivo</h3></div>
+        <ul class="lista">
+          <li><i class="fa-solid fa-circle-check verde-i"></i><b>Primario:</b> corredores de 18 a 35 años de Punata y el Valle Alto</li>
+          <li><i class="fa-solid fa-circle-check verde-i"></i><b>Secundario:</b> corredores de 36 a 45 años de la región</li>
+          <li><i class="fa-solid fa-circle-check verde-i"></i>Usuarios de smartphone con interés en salud y bienestar</li>
+        </ul>
+      </div>
+      <div class="card reveal" data-d="3">
+        <div class="card-head"><span class="icon-chip morado"><i class="fa-solid fa-ranking-star"></i></span><h3>Ventaja competitiva</h3></div>
+        <table class="tabla-comp">
+          <tr><th></th><th class="col-rt">RunTrack</th><th>Strava</th><th>Nike RC</th></tr>
+          <tr><td>Rutas locales</td><td class="col-rt"><i class="fa-solid fa-check"></i></td><td><i class="fa-solid fa-xmark"></i></td><td><i class="fa-solid fa-xmark"></i></td></tr>
+          <tr><td>Precio/mes</td><td class="col-rt">Bs. 20</td><td>Bs. 60+</td><td>Gratis*</td></tr>
+          <tr><td>Eventos locales</td><td class="col-rt"><i class="fa-solid fa-check"></i></td><td><i class="fa-solid fa-xmark"></i></td><td><i class="fa-solid fa-xmark"></i></td></tr>
+          <tr><td>Modo offline</td><td class="col-rt"><i class="fa-solid fa-check"></i></td><td>Parcial</td><td>Parcial</td></tr>
+        </table>
+        <p class="nota">* Funciones limitadas</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ 07 · MARCO LEGAL ════════ -->
+<section class="slide bg-legal" id="s7">
+  <div class="blob blob-5"></div>
+  <div class="slide-content">
+    <div class="kicker claro reveal" data-d="0"><span class="kicker-num">07</span><span class="kicker-line"></span>FORMALIZACIÓN</div>
+    <h2 class="claro reveal" data-d="1">Marco legal y <em class="hl-amarillo">tributario</em></h2>
+    <div class="grid-3 alinear-stretch">
+      <div class="card glass-dark legal reveal" data-d="2">
+        <span class="icon-chip verde grande"><i class="fa-solid fa-building"></i></span>
+        <h3>Empresa Unipersonal</h3>
+        <p>Administración sencilla, menores costos de constitución y control directo</p>
+      </div>
+      <div class="card legal destacada reveal" data-d="3">
+        <span class="icon-chip amarillo grande"><i class="fa-solid fa-file-invoice-dollar"></i></span>
+        <h3>RTS · Categoría 1</h3>
+        <p>Capital de <b>Bs. 12.800</b><br><small>(rango 12.001 – 15.000)</small></p>
+        <div class="dato-hero">Bs. 47<small>/bimestre</small></div>
+        <span class="mini-pill">Unifica IVA + IT + IUE</span>
+      </div>
+      <div class="card glass-dark legal reveal" data-d="4">
+        <span class="icon-chip azul grande"><i class="fa-solid fa-clipboard-list"></i></span>
+        <h3>Registros</h3>
+        <p>SEPREC (Bs. 130) · NIT gratuito · Licencia municipal · Google Play y App Store</p>
+      </div>
+    </div>
+    <div class="franja glass-dark reveal" data-d="5">
+      <i class="fa-solid fa-scale-balanced"></i>
+      Límite del RTS: ventas anuales hasta <b>Bs. 184.000</b> — el proyecto opera muy por debajo
+    </div>
+  </div>
+</section>
+
+<!-- ════════ 08 · INVERSIÓN Y COSTOS ════════ -->
+<section class="slide bg-inversion" id="s8">
+  <div class="slide-content">
+    <div class="kicker reveal" data-d="0"><span class="kicker-num">08</span><span class="kicker-line"></span>ESTIMACIÓN DE CAPITAL</div>
+    <h2 class="reveal" data-d="1">Inversión y <em class="hl-naranja">costos</em></h2>
+    <div class="grid-2">
+      <div class="card reveal" data-d="2">
+        <div class="card-head"><span class="icon-chip naranja"><i class="fa-solid fa-sack-dollar"></i></span><h3>Inversión total: Bs. 12.800</h3></div>
+        <div class="dona-wrap"><canvas id="donaInversion"></canvas></div>
+        <ul class="leyenda">
+          <li><span class="dot dot-azul"></span>Equipo propio (en especie) · 4.800</li>
+          <li><span class="dot dot-naranja"></span>Gastos preoperativos · 2.600</li>
+          <li><span class="dot dot-verde"></span>Capital de trabajo · 4.766</li>
+          <li><span class="dot dot-morado"></span>Contingencia 5% · 634</li>
+        </ul>
+      </div>
+      <div class="col">
+        <div class="card stat reveal" data-d="3">
+          <div class="stat-icon grad-azul"><i class="fa-solid fa-wallet"></i></div>
+          <div><div class="stat-num">Bs. 8.000</div><div class="stat-label">aporte en efectivo + Bs. 4.800 en especie · <b>sin deuda</b></div></div>
+        </div>
+        <div class="card stat reveal" data-d="4">
+          <div class="stat-icon grad-naranja"><i class="fa-solid fa-arrows-rotate"></i></div>
+          <div><div class="stat-num">Bs. 998,50</div><div class="stat-label">costos fijos mensuales (alquiler, internet, contador, promoción, RTS)</div></div>
+        </div>
+        <div class="card stat reveal" data-d="5">
+          <div class="stat-icon grad-verde"><i class="fa-solid fa-cloud"></i></div>
+          <div><div class="stat-num">Bs. 5,00</div><div class="stat-label">costo variable por suscriptor (comisión 15% + servicios en la nube)</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ 09 · VIABILIDAD FINANCIERA ════════ -->
+<section class="slide bg-finanzas" id="s9">
+  <div class="blob blob-6"></div>
+  <div class="slide-content">
+    <div class="kicker claro reveal" data-d="0"><span class="kicker-num">09</span><span class="kicker-line"></span>PLAN FINANCIERO</div>
+    <h2 class="claro reveal" data-d="1">Viabilidad <em class="hl-verde">financiera</em></h2>
+    <div class="grid-4">
+      <div class="card kpi reveal" data-d="2">
+        <i class="fa-solid fa-scale-balanced kpi-ico verde-i"></i>
+        <div class="kpi-num">67</div>
+        <div class="kpi-label">suscriptores · punto de equilibrio (meta: 75)</div>
+      </div>
+      <div class="card kpi reveal" data-d="3">
+        <i class="fa-solid fa-money-bill-trend-up kpi-ico azul-i"></i>
+        <div class="kpi-num">13.514</div>
+        <div class="kpi-label">VAN en Bs. a 3 años (tasa 12%)</div>
+      </div>
+      <div class="card kpi reveal" data-d="4">
+        <i class="fa-solid fa-percent kpi-ico naranja-i"></i>
+        <div class="kpi-num">48%</div>
+        <div class="kpi-label">TIR — supera ampliamente el 12%</div>
+      </div>
+      <div class="card kpi reveal" data-d="5">
+        <i class="fa-regular fa-clock kpi-ico morado-i"></i>
+        <div class="kpi-num">≈ 2 años</div>
+        <div class="kpi-label">recuperación de la inversión</div>
+      </div>
+    </div>
+    <div class="card grafico reveal" data-d="6">
+      <div class="card-head"><span class="icon-chip verde"><i class="fa-solid fa-chart-column"></i></span><h3>Flujo neto proyectado <small class="suave">(60 → 120 → 180 suscriptores)</small></h3></div>
+      <div class="chart-wrap"><canvas id="chartFlujo"></canvas></div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ 10 · PLAN DE ACCIÓN ════════ -->
+<section class="slide bg-plan" id="s10">
+  <div class="slide-content">
+    <div class="kicker reveal" data-d="0"><span class="kicker-num">10</span><span class="kicker-line"></span>CRONOGRAMA</div>
+    <h2 class="reveal" data-d="1">Plan de acción · <em class="hl-morado">12 meses</em></h2>
+    <div class="timeline">
+      <div class="tl-track"></div>
+      <div class="tl-item reveal" data-d="2">
+        <div class="tl-dot grad-verde">1-3</div>
+        <div class="card tl-card"><i class="fa-solid fa-stamp tl-ico"></i><h4>Formalización</h4><p>SEPREC, NIT, licencia municipal</p></div>
+      </div>
+      <div class="tl-item reveal" data-d="3">
+        <div class="tl-dot grad-azul">2-8</div>
+        <div class="card tl-card"><i class="fa-solid fa-laptop-code tl-ico"></i><h4>Desarrollo MVP</h4><p>Diseño, programación y rutas verificadas</p></div>
+      </div>
+      <div class="tl-item reveal" data-d="4">
+        <div class="tl-dot grad-naranja">7-9</div>
+        <div class="card tl-card"><i class="fa-solid fa-vial-circle-check tl-ico"></i><h4>Pruebas beta</h4><p>Corredores voluntarios de la región</p></div>
+      </div>
+      <div class="tl-item reveal" data-d="5">
+        <div class="tl-dot grad-rojo">9</div>
+        <div class="card tl-card"><i class="fa-solid fa-rocket tl-ico"></i><h4>Lanzamiento</h4><p>Tiendas de apps + campaña (Bs. 900)</p></div>
+      </div>
+      <div class="tl-item reveal" data-d="6">
+        <div class="tl-dot grad-morado">10-12</div>
+        <div class="card tl-card"><i class="fa-solid fa-headset tl-ico"></i><h4>Operación</h4><p>Soporte, ajustes y evaluación</p></div>
+      </div>
+    </div>
+    <div class="franja oscura reveal" data-d="7">
+      <i class="fa-solid fa-coins"></i>
+      Presupuesto del plan: <b>Bs. 2.600</b> — concilia exactamente con los gastos preoperativos
+    </div>
+  </div>
+</section>
+
+<!-- ════════ 11 · CONCLUSIONES ════════ -->
+<section class="slide bg-final" id="s11">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="slide-content">
+    <div class="kicker claro reveal" data-d="0"><span class="kicker-num">11</span><span class="kicker-line"></span>CIERRE</div>
+    <h2 class="claro reveal" data-d="1">Conclusiones</h2>
+    <div class="grid-3">
+      <div class="card glass-dark conclusion reveal" data-d="2">
+        <span class="icon-chip verde grande"><i class="fa-solid fa-store"></i></span>
+        <h3>Comercial</h3>
+        <p>Demanda real no atendida por las apps internacionales y propuesta diferenciada para el Valle Alto</p>
+      </div>
+      <div class="card glass-dark conclusion reveal" data-d="3">
+        <span class="icon-chip azul grande"><i class="fa-solid fa-microchip"></i></span>
+        <h3>Técnica</h3>
+        <p>Tecnologías maduras y gratuitas, dominadas por el emprendedor, con equipo propio disponible</p>
+      </div>
+      <div class="card glass-dark conclusion reveal" data-d="4">
+        <span class="icon-chip amarillo grande"><i class="fa-solid fa-chart-pie"></i></span>
+        <h3>Financiera</h3>
+        <p>Inversión accesible (Bs. 12.800), VAN positivo, TIR del 48% y operación formal dentro del RTS</p>
+      </div>
+    </div>
+    <div class="cierre reveal" data-d="5">
+      <p class="frase">RunTrack es un emprendimiento <b>viable, formal y sostenible</b>,<br>que une la tecnología con el deporte del Valle Alto</p>
+      <div class="gracias"><i class="fa-solid fa-person-running"></i> ¡Gracias por su atención!</div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ CONTROLES ════════ -->
+<nav class="controles">
+  <button id="btnPrev" title="Anterior (←)"><i class="fa-solid fa-chevron-left"></i></button>
+  <span id="contador">1 / 11</span>
+  <button id="btnNext" title="Siguiente (→)"><i class="fa-solid fa-chevron-right"></i></button>
+  <button id="btnFull" title="Pantalla completa (F)"><i class="fa-solid fa-expand"></i></button>
+</nav>
+<div class="dots" id="dots"></div>
+<div class="barra-progreso"><div id="progreso"></div></div>
+
+<script src="main.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a0a5a4a6296ae7a7',t:'MTc4MTIzMzYyNA=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
